@@ -1,0 +1,15 @@
+{
+    "read_ecu_info": {
+        "name": "Read ECU Info",
+        "cmd": 1,
+        "data": [],
+        "expected_response": 2
+    },
+    
+    "reset_ecu": {
+        "name": "Reset ECU",
+        "cmd": 5,
+        "data": [1],
+        "expected_response": 6
+    }
+}
